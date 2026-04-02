@@ -33,7 +33,17 @@ void input()
     }
 }
 
+// create function mergeSort
+void mergeSort(int low, int high)
+{
+    if (low >= high)
+    {
+        return;
+    }
+}
+
 int main()
 {
     input();
+    mergeSort(0, n - 1);
 }
